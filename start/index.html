@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#faf8ef">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-7dwvxd3157VFZ0MqKTs3kZGUz7MXqlJapLRmncEYdKo=' 'sha256-GPwpTn2dYc5/PxNGN74UAIk+WG+ADoyX+J4BK+RptYs='; connect-src 'self'; style-src 'self' 'unsafe-inline'; frame-src blob:; img-src data: blob:; font-src data:; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <title>Перегляд за посиланням</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="view.css" integrity="sha256-kb6K02kwVoEalRuRtkc4c5B120z8B69wkY1OZuU+nwc=">
+  <script defer src="view.js" integrity="sha256-ewBiydj34Yx9Q53309igR+Evny3+2WtJvnkW512nF8E="></script>
+</head>
+<body>
+  <main id="lock">
+    <div role="status">
+      <svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v4"/></svg>
+      <h1 id="heading">Потрібне повне посилання</h1>
+      <p id="detail">Ще раз відкрийте запрошення з повідомлення. Адреса має містити знак # і всю частину після нього.</p>
+      <noscript>Для перегляду увімкніть JavaScript у браузері.</noscript>
+      <button id="again" hidden>Повторити</button>
+    </div>
+  </main>
+  <main id="menu" hidden>
+    <div class="brand">
+      <img id="brand" alt="" width="490" height="72">
+      <span class="private"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1L11 6M14 10a5 5 0 0 0-7.1 0l-3 3A5 5 0 1 0 11 20l2-2"/></svg>Доступ за посиланням</span>
+    </div>
+    <h1 id="choose" tabindex="-1">Що відкрити?</h1>
+    <div id="options"></div>
+    <p id="message" role="status" aria-live="polite"></p>
+    <template id="card">
+      <button class="item" type="button">
+        <span class="picture"><img alt=""></span>
+        <span class="text"><span class="title"></span><span class="desc"></span>
+          <span class="action"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></span>
+        </span>
+      </button>
+    </template>
+  </main>
+  <section id="stage" hidden>
+    <div id="bar">
+      <button id="back" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H4M11 5l-7 7 7 7"/></svg>До вибору</button>
+      <span id="current"></span>
+    </div>
+    <div id="inside"></div>
+  </section>
+</body>
+</html>
