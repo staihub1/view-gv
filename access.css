@@ -1,0 +1,10 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:#081620;color:#f5f8fc;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{display:grid;place-items:center;overflow:auto;background:radial-gradient(ellipse at 87% -10%,#2d4457 0%,#122534 39%,#081620 81%)}
+main{width:min(84vw,620px);padding-block:3rem}
+.label{display:flex;align-items:center;gap:15px;color:#ffd4a2;text-transform:uppercase;letter-spacing:.14em;font-size:.81rem;font-weight:600}
+h1{font-weight:550;letter-spacing:-.043em;font-size:clamp(2.15rem,6.8vw,4.1rem);line-height:1.04;margin:30px 0 20px;text-wrap:balance}
+p,noscript{color:#d2dce4;line-height:1.55;font-size:clamp(1rem,2vw,1.22rem);max-width:40ch}
+.loading .label svg{animation:pulse 1.6s ease infinite alternate}
+@keyframes pulse{from{opacity:.5}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
